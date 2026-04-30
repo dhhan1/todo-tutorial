@@ -5,8 +5,10 @@
 ## 기술 스택
 
 - **Framework**: Next.js 16 (App Router, Turbopack)
-- **UI**: shadcn/ui + Tailwind CSS v4
-- **언어**: TypeScript
+- **UI**: shadcn/ui (radix-maia 스타일, taupe 베이스) + Tailwind CSS v4
+- **Runtime**: React 19
+- **언어**: TypeScript / ESLint / Prettier
+- **패키지 매니저**: bun
 - **테마**: next-themes (다크 모드 지원)
 
 ## 관련 링크
@@ -17,23 +19,22 @@
 ## 시작하기
 
 ```bash
-# 의존성 설치
-npm install
-
-# 개발 서버 실행
-npm run dev
+bun install
+bun dev
 ```
+
+개발 서버는 기본적으로 [http://localhost:3000](http://localhost:3000) 에서 열립니다.
 
 ## 사용 가능한 스크립트
 
 | 명령어 | 설명 |
 |--------|------|
-| `npm run dev` | Turbopack 개발 서버 실행 |
-| `npm run build` | 프로덕션 빌드 |
-| `npm run start` | 프로덕션 서버 실행 |
-| `npm run lint` | ESLint 검사 |
-| `npm run format` | Prettier 포맷 |
-| `npm run typecheck` | TypeScript 타입 검사 |
+| `bun dev` | Turbopack 개발 서버 실행 |
+| `bun run build` | 프로덕션 빌드 |
+| `bun run start` | 빌드 결과 실행 |
+| `bun run lint` | ESLint 검사 |
+| `bun run format` | Prettier 포맷팅 |
+| `bun run typecheck` | TypeScript 타입 검사 |
 
 ## 챕터별 시작 브랜치
 
@@ -54,10 +55,10 @@ plugin·marketplace 의 동작 원리는 Chapter 06 의 "기존 Skill 가져다 
 shadcn/ui 컴포넌트는 다음과 같이 추가합니다.
 
 ```bash
-npx shadcn@latest add button
+bunx --bun shadcn@latest add button
 ```
 
-`components` 디렉토리에 컴포넌트가 추가됩니다.
+`components/ui` 디렉토리에 컴포넌트가 추가됩니다.
 
 ## 컴포넌트 사용
 
