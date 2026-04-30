@@ -2,10 +2,38 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 기술 스택
+
+- **Framework**: Next.js 16 (App Router, Turbopack)
+- **UI**: shadcn/ui + Tailwind CSS v4
+- **언어**: TypeScript
+- **테마**: next-themes (다크 모드 지원)
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
 - 수강생 결과물 공유: https://claude-hunt.com
+
+## 시작하기
+
+```bash
+# 의존성 설치
+npm install
+
+# 개발 서버 실행
+npm run dev
+```
+
+## 사용 가능한 스크립트
+
+| 명령어 | 설명 |
+|--------|------|
+| `npm run dev` | Turbopack 개발 서버 실행 |
+| `npm run build` | 프로덕션 빌드 |
+| `npm run start` | 프로덕션 서버 실행 |
+| `npm run lint` | ESLint 검사 |
+| `npm run format` | Prettier 포맷 |
+| `npm run typecheck` | TypeScript 타입 검사 |
 
 ## 챕터별 시작 브랜치
 
