@@ -2,19 +2,19 @@
 
 [Claude Code Playbook](https://docs.claude-hunt.com) 강의의 실습용 저장소입니다. Next.js 와 shadcn/ui 로 시작하는 작은 Todo 앱을 단계별로 발전시키며 Claude Code 사용법을 익힙니다.
 
+## 기술 스택
+
+- **Framework**: Next.js 16 (App Router, Turbopack)
+- **UI**: shadcn/ui (radix-maia 스타일, taupe 베이스) + Tailwind CSS v4
+- **Runtime**: React 19
+- **언어**: TypeScript / ESLint / Prettier
+- **패키지 매니저**: bun
+- **테마**: next-themes (다크 모드 지원)
+
 ## 관련 링크
 
 - 강의 본문: https://docs.claude-hunt.com
 - 수강생 결과물 공유: https://claude-hunt.com
-
-## 기술 스택
-
-- Next.js 16 (App Router, Turbopack)
-- React 19
-- Tailwind CSS v4
-- shadcn/ui (radix-maia 스타일, taupe 베이스)
-- TypeScript / ESLint / Prettier
-- 패키지 매니저: bun
 
 ## 시작하기
 
@@ -25,15 +25,16 @@ bun dev
 
 개발 서버는 기본적으로 [http://localhost:3000](http://localhost:3000) 에서 열립니다.
 
-자주 쓰는 스크립트:
+## 사용 가능한 스크립트
 
-```bash
-bun run build      # 프로덕션 빌드
-bun run start      # 빌드 결과 실행
-bun run lint       # ESLint
-bun run typecheck  # tsc --noEmit
-bun run format     # Prettier 포맷팅
-```
+| 명령어 | 설명 |
+|--------|------|
+| `bun dev` | Turbopack 개발 서버 실행 |
+| `bun run build` | 프로덕션 빌드 |
+| `bun run start` | 빌드 결과 실행 |
+| `bun run lint` | ESLint 검사 |
+| `bun run format` | Prettier 포맷팅 |
+| `bun run typecheck` | TypeScript 타입 검사 |
 
 ## 챕터별 시작 브랜치
 
